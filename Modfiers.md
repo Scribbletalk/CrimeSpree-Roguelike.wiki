@@ -1,9 +1,16 @@
 ## Loud
 
+### Custom
+
 | Name | Description |
 |------|-------------|
 | **Shocking Surprise** | Tasers release an electric burst on death, stunning nearby players for 2 seconds. |
 | **Guilty Conscience** | Each civilian killed permanently reduces your max health by 5% for this mission, up to 30% total. |
+
+### Vanilla
+
+| Name | Description |
+|------|-------------|
 | **Pain Tolerance** | Enemies have an 80% chance to resist stagger. |
 | **Toxic Takedown** | Killed Cloakers leave behind a toxic cloud that drains 5% of your max health every second. |
 | **Rapid Shock** | The tasing knockout effect now knocks a player out 50% faster. |
@@ -29,6 +36,8 @@
 ---
 
 ## Stealth
+
+### Vanilla
 
 | Name | Description |
 |------|-------------|
