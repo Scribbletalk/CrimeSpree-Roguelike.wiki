@@ -31,7 +31,6 @@
 | **BONNIE'S LUCKY CHIP** | Each hit has a small chance to instantly kill the target. |
 | **PLUSH SHARK** | Saves you from a killing blow once per life, restores full health and armor, then grants brief invulnerability. |
 | **JIRO'S LAST WISH** | Sprint while charging a melee attack. Increases melee damage. |
-| **PICKLE JAR** | Reduces incoming damage based on how many enemies are nearby. |
 | **DEAREST POSSESSION** | Healing at full health converts to temporary shields that quickly fade away. |
 | **VIKLUND'S VINYL** | ...and his beats were electric. |
 
