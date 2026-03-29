@@ -4,7 +4,7 @@
 
 | Name | Description |
 |------|-------------|
-| **Shocking Surprise** | Tasers release an electric burst on death, stunning nearby players for 2 seconds. |
+| **Shocking Surprise** | Tasers release an electric burst on death, slowing nearby players and preventing sprint for 3 seconds. |
 | **Guilty Conscience** | Each civilian killed permanently reduces your max health by 5% for this mission, up to 30% total. |
 
 ### Vanilla
